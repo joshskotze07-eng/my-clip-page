@@ -1,6 +1,6 @@
 # My Clip Page
 
-Before every job, read rules.md and follow every rule.
+Before every job, read rules.md and follow every rule. Before every edit, read style.md.
 
 ## What this page is
 A faceless clip page. We cut short vertical clips from long videos (streams, podcasts, interviews) and post them on TikTok and Instagram.
