@@ -25,6 +25,16 @@ Find the best moments, plan the edit, write the captions, build the video, check
 - `long-form/`: the full videos we clip from.
 - `finished/`: finished clips, ready to be checked and posted.
 
+## Clips that worked (copy what made these work)
+1. **NickEh30 goes insane killing people** (WAVO, 32s): 824K likes, 3K comments, 237K shares.
+   Worked because: non-stop chaos from a streamer losing control, cut tight to music with sound effects. Huge shares: people send it to friends.
+2. **IShowSpeed rages after failing to steal a car** (Yarco): 672K likes, 8.9K comments, 49.5K shares.
+   Worked because: a big streamer's rage over something about the game itself. The caption sets up the moment ("finding out you can't steal cars in GTA 6"). Most comments of the three: people reply to argue or laugh at him.
+3. **Lacy accidentally kicks a dog** (Dkclips): 171K likes, 689 comments, 65.5K shares.
+   Worked because: a sudden, short accident with an instant "oh no" reaction. Quick to understand, easy to share.
+
+What they have in common: a well-known streamer, one clear funny moment, the reaction on camera, and it's understood in the first seconds.
+
 ## Scoring a new long video
 Rate it from 1 to 5 on each of these:
 a) How funny the moments are: fails, chaos, big reactions, lines people would quote.
