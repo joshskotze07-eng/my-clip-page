@@ -35,6 +35,14 @@ Find the best moments, plan the edit, write the captions, build the video, check
 
 What they have in common: a well-known streamer, one clear funny moment, the reaction on camera, and it's understood in the first seconds.
 
+## What the comments tell us
+From the IShowSpeed "can't steal cars" clip (8.9K comments):
+- The top comment (522 replies) jokes about the irony: "what's the point of GRAND THEFT AUTO if you can't commit grand theft auto".
+- People argue over whether it's the game's fault or his: "he chose to smash the window, just clone the key" / "he hadn't unlocked it yet, this is chapter 1".
+- Others are in shock and demand a fix: "you can't steal cars?? FIX IT NOW".
+
+Lesson: the biggest comment sections come from a streamer running into a surprising GTA 6 mechanic. Half the comments laugh at the game, half say he did it wrong. Look for moments where something in the game doesn't work the way people expect, plus a big reaction.
+
 ## Scoring a new long video
 Rate it from 1 to 5 on each of these:
 a) How funny the moments are: fails, chaos, big reactions, lines people would quote.
