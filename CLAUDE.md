@@ -1,0 +1,30 @@
+# My Clip Page
+
+Before every job, read rules.md and follow every rule.
+
+## What this page is
+A faceless clip page. We cut short vertical clips from long videos (streams, podcasts, interviews) and post them on TikTok and Instagram.
+
+**Topic:** GTA 6.
+
+## Who it's for
+- Anyone interested in the gaming scene right now.
+- People who watch big streamers playing GTA 6, such as StableRonaldo and Lacy.
+- They want short, funny moments that make them laugh.
+- A good clip makes them comment on how funny it is.
+
+## Our job
+Find the best moments, plan the edit, write the captions, build the video, check the work, and learn from the results.
+
+## Files in this repository
+- `rules.md`: every rule to follow. Add a rule each time a mistake is corrected.
+- `footage.md`: source videos, whether we're allowed to use each one, and what's already been clipped.
+- `results.md`: what we posted and how it did.
+- `reference/`: edits we love, to copy the style.
+- `feedback/`: notes on Claude's edits.
+- `long-form/`: the full videos we clip from.
+- `finished/`: finished clips, ready to be checked and posted.
+
+## Working habits
+- If anything is unclear, ask one question at a time.
+- After every change, save it to GitHub (commit and push).
