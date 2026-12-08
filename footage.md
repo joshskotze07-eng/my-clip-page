@@ -35,7 +35,7 @@ Funny moments spotted while scoring:
 ## Notes: Testing Everything In GTA 6 (LazarBeam)
 Score: funny 5/5, clear what's happening 4/5, makes sense to a stranger 5/5. Worth using.
 Why: a joke every few seconds, and it's split into short "GTA 6 myth" tests that each stand on their own. Only 14 minutes, so fewer clips than a long stream, but nearly every chapter is usable.
-Watch for: lots of swearing (bleep or cut for TikTok).
+Watch for: lots of swearing. Keep the audio and put asterisks in the captions (rule 11).
 
 Funny moments spotted while scoring:
 - 0:35 to 1:28: mobility scooter off the tallest mountain, scrolling TikTok on the way down.
