@@ -4,10 +4,11 @@ Our source videos: where each one came from, whether we're allowed to use it, an
 
 | Video | Length | Creator | Link | Score | Allowed to use? | Clips already made |
 |-------|--------|---------|------|-------|-----------------|--------------------|
-| Robbing EVERY BIG BANK In GTA 6 Without Getting Caught... | 27:16 | Kai Cenat Gaming | https://www.youtube.com/watch?v=ie_foD_NogI | 9/15 | Not confirmed | Nothing clipped yet |
+| Robbing EVERY BIG BANK In GTA 6 Without Getting Caught... | 27:16 | Kai Cenat Gaming | https://www.youtube.com/watch?v=ie_foD_NogI | 11/15 | Not confirmed | Nothing clipped yet |
 
 ## Notes: Robbing EVERY BIG BANK (Kai Cenat Gaming)
-Score: bold or arguable 2/5, clear claims 3/5, makes sense to a stranger 4/5.
+Score: funny 4/5, clear what's happening 3/5, makes sense to a stranger 4/5. Worth using.
+Why: plenty of fails and big reactions (Lucia, the guards, cops driving past). Some stretches are just "come on, come on", so pick moments carefully.
 
 Funny moments spotted while scoring:
 - 0:20 to 0:36: a random driver makes him crash into the armoured truck.

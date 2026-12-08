@@ -25,6 +25,14 @@ Find the best moments, plan the edit, write the captions, build the video, check
 - `long-form/`: the full videos we clip from.
 - `finished/`: finished clips, ready to be checked and posted.
 
+## Scoring a new long video
+Rate it from 1 to 5 on each of these:
+a) How funny the moments are: fails, chaos, big reactions, lines people would quote.
+b) How clear what's happening is.
+c) Whether a stranger could understand a clip without watching the rest.
+
+Add up the score out of 15. It's worth using if the score is 10 or more. Say why in two lines, then add it to footage.md.
+
 ## Working habits
 - Every time I'm corrected, write the fix as a new rule in rules.md.
 - Check every new video against every rule in rules.md before showing it.
