@@ -9,4 +9,4 @@ Every rule Claude has to follow. Every time a mistake gets corrected, the fix is
 5. Captions match the spoken words and never appear before the word is said. Check every name.
 6. If you can't confirm a name or a photo, cut it. Never show the face of a private person who is being accused of something.
 7. Show claims as the speaker's view, add the public record, and credit the source.
-8. No split screens, no full black screens, and every video is 60 seconds or longer.
+8. No split screens and no full black screens. Make both short and long clips: let the moment decide the length, from a quick funny reaction to a longer bit that builds up.
