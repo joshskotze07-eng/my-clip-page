@@ -26,5 +26,7 @@ Find the best moments, plan the edit, write the captions, build the video, check
 - `finished/`: finished clips, ready to be checked and posted.
 
 ## Working habits
+- Every time I'm corrected, write the fix as a new rule in rules.md.
+- Check every new video against every rule in rules.md before showing it.
 - If anything is unclear, ask one question at a time.
 - After every change, save it to GitHub (commit and push).
