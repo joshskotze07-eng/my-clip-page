@@ -58,3 +58,5 @@ Funny moments spotted while scoring:
 | 8 | 8:41 | 9:20 | 39s | Steals a plane, fighter jets intercept. "I'm innocent, I swear." | Big chaos plus a cinematic landing on a train | 7 |
 | 9 | 4:15 | 4:45 | 30s short | Swims into a whale. "What's your mom doing in GTA 6?" | Surprise plus a joke line | 7 |
 | 10 | 12:30 | 13:17 | 47s | Gets six stars in a tank. "The tank's in the sky." | New six-star feature; weaker payoff | 6 |
+
+**Picked for the first 3 test clips:** #1 alligator (7:51 to 8:13), #2 parrots (6:31 to 7:16), #3 mobility scooter (0:35 to 1:28). Post them, then check the numbers after 3 days before making more.
