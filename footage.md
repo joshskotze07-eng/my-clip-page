@@ -49,7 +49,7 @@ Funny moments spotted while scoring:
 | # | Start | End | Length | Moment | Why a stranger would comment | Score |
 |---|-------|-----|--------|--------|------------------------------|-------|
 | 1 | 7:51 | 8:13 | 22s short | "GTA 6 myth: do alligators eat you?" It bites his head. | Surprise game feature plus an instant reaction; people argue whether it's real | 9 |
-| 2 | 6:31 | 7:16 | 45s | Talking parrots call him broke, so he gets revenge | Absurd, quotable lines ("he's calling me poor"); needs bleeps | 9 |
+| 2 | 6:31 | 7:16 | 45s | Talking parrots call him broke, so he gets revenge | Absurd, quotable lines ("he's calling me poor"); asterisk the swears in captions | 9 |
 | 3 | 0:35 | 1:28 | 53s | Mobility scooter off the tallest mountain, scrolling TikTok on the way down | Myth test with a payoff; "no way this worked" | 8 |
 | 4 | 9:32 | 10:57 | 85s long | Trying to stop the train, then burying an NPC with a dump truck | "You're meant to run straight through me": people argue about the physics | 8 |
 | 5 | 5:18 | 5:46 | 28s short | A dog on a jet ski takes him to a dog colony | Unbelievable Easter egg, very shareable | 8 |

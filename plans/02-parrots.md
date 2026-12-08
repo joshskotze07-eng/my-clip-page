@@ -12,7 +12,7 @@ Swearing: keep the real audio, no bleeps. The captions show each swear with an a
 |---|---|---|---|---|
 | 0:00 to 0:03 | 6:33 | "Parrot paradise. I want to go in here." | Title card: "LazarBeam meets the GTA 6 parrots", facecam visible from frame 1 | Start on "Parrot" |
 | 0:03 to 0:09 | 6:38 | "Hello birds. Supposedly... the birds talk." | Small parrot icon on "the birds talk" | Cut the pause after "Hello birds" if over 1s |
-| 0:09 to 0:15 | 6:43 | Parrot: "Let's just eat [swear]... and chill." | Gameplay on the parrots | Camera still. Bleep each swear |
+| 0:09 to 0:15 | 6:43 | Parrot: "Let's just eat [swear]... and chill." | Gameplay on the parrots | Camera still. Asterisk the swears in the captions |
 | 0:15 to 0:19 | 6:49 | Parrot: "He's broke as [swear]. Broke as [swear], bro." | Gameplay on the parrot | Asterisks in the captions |
 | 0:19 to 0:23 | 6:53 | "Bro, he's calling me poor. That's so mean." | Facecam reaction | **The one zoom:** push in on his face as he realises |
 | 0:23 to 0:29 | 6:56 | "I actually don't have any money right now. I do have zero dollars. Let's see who's really poor." | "$0" wallet icon on "zero dollars"; ease the zoom back out | Camera still |
