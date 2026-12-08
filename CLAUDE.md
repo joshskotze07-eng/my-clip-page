@@ -33,6 +33,10 @@ c) Whether a stranger could understand a clip without watching the rest.
 
 Add up the score out of 15. It's worth using if the score is 10 or more. Say why in two lines, then add it to footage.md.
 
+## Nightly footage check
+We post 3 clips a day, so a week's worth is 21 clips.
+Every night, when asked: count the funny moments not yet clipped across footage.md, and tell me if we've got less than a week's worth (under 21). If so, ask for more long videos.
+
 ## Working habits
 - Every time I'm corrected, write the fix as a new rule in rules.md.
 - Check every new video against every rule in rules.md before showing it.
