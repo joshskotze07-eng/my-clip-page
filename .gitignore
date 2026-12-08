@@ -1,0 +1,5 @@
+long-form/*
+!long-form/.gitkeep
+*.wav
+tools/*.bin
+tools/words/

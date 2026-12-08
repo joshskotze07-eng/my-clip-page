@@ -1,0 +1,96 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Word,Arial Black,110,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,9,4,2,60,60,330,1
+Style: Title,Arial Black,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,8,70,70,250,1
+Style: Icon,Segoe UI Emoji,170,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,6,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.00,Title,,0,0,0,,{\fad(0,250)}LazarBeam tests a GTA 6 myth
+Dialogue: 2,0:00:07.10,0:00:09.00,Icon,,0,0,0,,{\pos(880,430)\c&H00C800&\fscx40\fscy40\t(0,180,\fscx100\fscy100)}🐊
+Dialogue: 2,0:00:24.90,0:00:26.00,Icon,,0,0,0,,{\pos(880,430)\c&H00D000&\fscx40\fscy40\t(0,180,\fscx100\fscy100)}✔
+Dialogue: 3,0:00:00.16,0:00:00.93,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}They
+Dialogue: 3,0:00:00.93,0:00:01.50,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}got
+Dialogue: 3,0:00:01.50,0:00:02.50,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}crocodiles.
+Dialogue: 3,0:00:03.80,0:00:04.32,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}Hey
+Dialogue: 3,0:00:04.32,0:00:04.94,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}you
+Dialogue: 3,0:00:04.94,0:00:05.12,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}guys
+Dialogue: 3,0:00:05.12,0:00:05.36,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}need
+Dialogue: 3,0:00:05.36,0:00:05.40,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}a
+Dialogue: 3,0:00:05.40,0:00:05.99,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}friend?
+Dialogue: 3,0:00:05.99,0:00:06.28,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}GTA
+Dialogue: 3,0:00:06.28,0:00:06.57,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}6
+Dialogue: 3,0:00:06.57,0:00:06.95,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}myth.
+Dialogue: 3,0:00:06.95,0:00:07.14,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}do
+Dialogue: 3,0:00:07.14,0:00:08.10,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}alligators
+Dialogue: 3,0:00:08.10,0:00:08.42,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}eat
+Dialogue: 3,0:00:08.42,0:00:08.71,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}you
+Dialogue: 3,0:00:08.71,0:00:08.86,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}let
+Dialogue: 3,0:00:08.86,0:00:08.96,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}me
+Dialogue: 3,0:00:08.96,0:00:09.16,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}tell
+Dialogue: 3,0:00:09.16,0:00:09.31,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}you
+Dialogue: 3,0:00:09.31,0:00:09.77,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}something
+Dialogue: 3,0:00:09.77,0:00:09.91,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}No.
+Dialogue: 3,0:00:09.91,0:00:10.03,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}let
+Dialogue: 3,0:00:10.03,0:00:10.11,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}me
+Dialogue: 3,0:00:10.11,0:00:10.27,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}tell
+Dialogue: 3,0:00:10.27,0:00:10.39,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}you
+Dialogue: 3,0:00:10.39,0:00:11.39,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}something
+Dialogue: 3,0:00:11.51,0:00:11.51,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}Let
+Dialogue: 3,0:00:11.51,0:00:11.51,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}me
+Dialogue: 3,0:00:11.51,0:00:11.60,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}tell
+Dialogue: 3,0:00:11.60,0:00:11.91,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}you
+Dialogue: 3,0:00:11.91,0:00:12.91,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}something.
+Dialogue: 3,0:00:13.12,0:00:13.20,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}Oh
+Dialogue: 3,0:00:13.20,0:00:13.70,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}god.
+Dialogue: 3,0:00:13.70,0:00:14.13,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}That's
+Dialogue: 3,0:00:14.13,0:00:14.22,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}my
+Dialogue: 3,0:00:14.22,0:00:14.73,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}fault.
+Dialogue: 3,0:00:14.73,0:00:15.11,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}Wow,
+Dialogue: 3,0:00:15.11,0:00:15.24,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}He
+Dialogue: 3,0:00:15.24,0:00:15.50,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}took
+Dialogue: 3,0:00:15.50,0:00:15.56,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}a
+Dialogue: 3,0:00:15.56,0:00:15.97,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}bite
+Dialogue: 3,0:00:15.97,0:00:16.17,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}out
+Dialogue: 3,0:00:16.17,0:00:16.31,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}of
+Dialogue: 3,0:00:16.31,0:00:16.47,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}me
+Dialogue: 3,0:00:16.47,0:00:16.74,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}oh
+Dialogue: 3,0:00:16.74,0:00:17.28,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}god,
+Dialogue: 3,0:00:17.28,0:00:17.68,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}he's got
+Dialogue: 3,0:00:17.68,0:00:17.96,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}me
+Dialogue: 3,0:00:17.96,0:00:18.15,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}oh
+Dialogue: 3,0:00:18.15,0:00:18.25,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}I
+Dialogue: 3,0:00:18.25,0:00:18.69,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}think
+Dialogue: 3,0:00:18.69,0:00:18.73,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}he's
+Dialogue: 3,0:00:18.73,0:00:18.93,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}got
+Dialogue: 3,0:00:18.93,0:00:19.29,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}oh
+Dialogue: 3,0:00:19.29,0:00:19.53,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}my
+Dialogue: 3,0:00:19.53,0:00:19.97,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}he
+Dialogue: 3,0:00:19.97,0:00:20.20,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}bit
+Dialogue: 3,0:00:20.20,0:00:20.64,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}me
+Dialogue: 3,0:00:20.64,0:00:20.66,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}he
+Dialogue: 3,0:00:20.66,0:00:21.05,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}bit
+Dialogue: 3,0:00:21.05,0:00:21.33,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}me
+Dialogue: 3,0:00:21.33,0:00:21.77,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}bloody
+Dialogue: 3,0:00:21.77,0:00:22.25,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}head.
+Dialogue: 3,0:00:22.25,0:00:22.41,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}well
+Dialogue: 3,0:00:22.41,0:00:22.45,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}I
+Dialogue: 3,0:00:22.45,0:00:22.78,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}couldn't
+Dialogue: 3,0:00:22.78,0:00:22.99,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}think
+Dialogue: 3,0:00:22.99,0:00:23.07,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}of
+Dialogue: 3,0:00:23.07,0:00:23.19,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}any
+Dialogue: 3,0:00:23.19,0:00:23.40,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}other
+Dialogue: 3,0:00:23.40,0:00:23.52,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}way
+Dialogue: 3,0:00:23.52,0:00:23.65,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}to
+Dialogue: 3,0:00:23.65,0:00:23.89,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}leave
+Dialogue: 3,0:00:23.89,0:00:24.29,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}the
+Dialogue: 3,0:00:24.29,0:00:24.69,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}zoo
+Dialogue: 3,0:00:24.69,0:00:24.97,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}so
+Dialogue: 3,0:00:24.97,0:00:25.28,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}myth
+Dialogue: 3,0:00:25.28,0:00:26.00,Word,,0,0,0,,{\fscx115\fscy115\t(0,90,\fscx100\fscy100)}confirmed!
