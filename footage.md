@@ -44,3 +44,17 @@ Funny moments spotted while scoring:
 - 6:31 to 7:16: talking parrots call him broke.
 - 7:51 to 8:13: "GTA 6 myth: do alligators eat you?"
 - 9:32 to 10:50: trying to stop the train, then burying an NPC with a dump truck.
+
+### Moment shortlist: LazarBeam (ranked; times from YouTube's transcript, check by ear)
+| # | Start | End | Length | Moment | Why a stranger would comment | Score |
+|---|-------|-----|--------|--------|------------------------------|-------|
+| 1 | 7:51 | 8:13 | 22s short | "GTA 6 myth: do alligators eat you?" It bites his head. | Surprise game feature plus an instant reaction; people argue whether it's real | 9 |
+| 2 | 6:31 | 7:16 | 45s | Talking parrots call him broke, so he gets revenge | Absurd, quotable lines ("he's calling me poor"); needs bleeps | 9 |
+| 3 | 0:35 | 1:28 | 53s | Mobility scooter off the tallest mountain, scrolling TikTok on the way down | Myth test with a payoff; "no way this worked" | 8 |
+| 4 | 9:32 | 10:57 | 85s long | Trying to stop the train, then burying an NPC with a dump truck | "You're meant to run straight through me": people argue about the physics | 8 |
+| 5 | 5:18 | 5:46 | 28s short | A dog on a jet ski takes him to a dog colony | Unbelievable Easter egg, very shareable | 8 |
+| 6 | 6:03 | 6:31 | 28s short | "GTA 6 myth: can you get eaten by a tiger?" | Same format as #1; myth confirmed | 7 |
+| 7 | 2:48 | 3:18 | 30s short | "Saving" drowning people. "I think a shark did that." | Dark, chaotic humour | 7 |
+| 8 | 8:41 | 9:20 | 39s | Steals a plane, fighter jets intercept. "I'm innocent, I swear." | Big chaos plus a cinematic landing on a train | 7 |
+| 9 | 4:15 | 4:45 | 30s short | Swims into a whale. "What's your mom doing in GTA 6?" | Surprise plus a joke line | 7 |
+| 10 | 12:30 | 13:17 | 47s | Gets six stars in a tank. "The tank's in the sky." | New six-star feature; weaker payoff | 6 |
