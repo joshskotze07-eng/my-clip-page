@@ -13,3 +13,4 @@ Every rule Claude has to follow. Every time a mistake gets corrected, the fix is
 9. Single-moment clips: show what's being talked about with a picture, and only use text when someone's being quoted. Only cut out the silences, keep the camera still, and zoom in once, on the most important moment (usually the streamer's reaction).
 10. Montage clips (many short moments from one streamer): use the WAVO style in style.md instead of rule 9. Fast cuts about every 2 seconds, black and white on the chaos, colour on the reactions, a calm or ironic song with sound effects, and the facecam always visible.
 11. Never bleep swear words. Keep the real audio, and write the swear in the captions with an asterisk (sh*t, f*ck).
+12. If the words can't be made out, don't guess. Put a funny caption that says so instead, for example *parrot gibberish*.

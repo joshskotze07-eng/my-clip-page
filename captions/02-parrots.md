@@ -1,7 +1,7 @@
 # Captions: clip 2, parrots
 
 ## On-screen captions (one word at a time, lower third)
-Exact words from YouTube's transcript. Swears keep their audio and get an asterisk (rule 11). YouTube hides the swear words as [ __ ], so each [swear?] gets filled in by ear when the video is built. Don't guess.
+Swears keep their audio and get an asterisk (rule 11). The parrots' lines can't be made out, so they show as *parrot gibberish* (rule 12).
 
 Parrot paradise. I want to go in here. Hello birds. Supposedly, supposedly he did. The birds talk.
 Parrot: Let's just eat [swear?]. Let's just eat [swear?] and chill. Let's just eat [swear?] and eat [swear?]. You want to eat [swear?]?
