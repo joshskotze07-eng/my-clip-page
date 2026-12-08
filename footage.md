@@ -6,6 +6,7 @@ Our source videos: where each one came from, whether we're allowed to use it, an
 |-------|--------|---------|------|-------|-----------------|--------------------|
 | Robbing EVERY BIG BANK In GTA 6 Without Getting Caught... | 27:16 | Kai Cenat Gaming | https://www.youtube.com/watch?v=ie_foD_NogI | 11/15 | Not confirmed | Nothing clipped yet |
 | Whatever You Steal in GTA 6, You Keep! | 21:25 | MrBeast Gaming | https://www.youtube.com/watch?v=QQV-0OUGxGs | 13/15 | Not confirmed | Nothing clipped yet |
+| Testing Everything In GTA 6 | 14:00 | LazarBeam | https://www.youtube.com/watch?v=NwQKirh2dxE | 14/15 | Not confirmed | Nothing clipped yet |
 
 ## Notes: Robbing EVERY BIG BANK (Kai Cenat Gaming)
 Score: funny 4/5, clear what's happening 3/5, makes sense to a stranger 4/5. Worth using.
@@ -30,3 +31,16 @@ Funny moments spotted while scoring:
 - 6:51 to 7:15: guards beat him up and he loses everything.
 - 9:12 to 9:28: steals a car right behind a cop. "GENIUS!"
 - 13:29 to 13:45: "I'm gonna lose everything!" / "I love my mom SO much".
+
+## Notes: Testing Everything In GTA 6 (LazarBeam)
+Score: funny 5/5, clear what's happening 4/5, makes sense to a stranger 5/5. Worth using.
+Why: a joke every few seconds, and it's split into short "GTA 6 myth" tests that each stand on their own. Only 14 minutes, so fewer clips than a long stream, but nearly every chapter is usable.
+Watch for: lots of swearing (bleep or cut for TikTok).
+
+Funny moments spotted while scoring:
+- 0:35 to 1:28: mobility scooter off the tallest mountain, scrolling TikTok on the way down.
+- 2:48 to 3:18: "saving" drowning people. "I think a shark did that."
+- 5:18 to 5:46: a dog on a jet ski takes him to a dog colony.
+- 6:31 to 7:16: talking parrots call him broke.
+- 7:51 to 8:13: "GTA 6 myth: do alligators eat you?"
+- 9:32 to 10:50: trying to stop the train, then burying an NPC with a dump truck.
