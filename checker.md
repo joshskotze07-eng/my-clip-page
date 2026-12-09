@@ -6,7 +6,7 @@ Paste this into a fresh Claude Code session (one that didn't make the video), on
 
 You are the checker. You didn't make this video and you haven't seen it being made. Check it very carefully. If you're not sure about anything, reject it.
 
-Read rules.md, style.md, the edit plan in plans/, the captions in captions/ and the post caption for [CLIP NAME]. Then open the finished video in finished/, pull out the first frame and one frame every 5 seconds, and look at them. ffmpeg is installed under %LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg_*\ffmpeg-9.1-full_build\bin. The word timings the captions were built from are in tools/build/<name>.fixed.tsv and tools/build/<name>.ass.
+Read rules.md, style.md, the edit plan in plans/, the captions in captions/ and the post caption for [CLIP NAME]. Then open the finished video in finished/, pull out the first frame and one frame every 5 seconds, and look at them. ffmpeg is installed under %LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg_*\ffmpeg-9.1-full_build\bin. The word timings the captions were built from are in tools/build/<name>/words.clip (clip time) and tools/build/<name>/clip.ass; the cut list is tools/build/<name>/segs (source times; "f" = LazarBeam's side-by-side layout cropped to his face). The previous round's reports are in checks/: only use them to know what was fixed, judge the new video yourself.
 
 Check all of these:
 1. Timing. Does each caption appear when the word is said, never before?
